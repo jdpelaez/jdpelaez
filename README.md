@@ -8,4 +8,6 @@ My doctoral research asks how evidence from malware analysis can support inciden
 
 - [Selected technical articles](https://jdpelaez.github.io/#publications) on digital operational resilience and cybersecurity incidents.
 - [Erasmus+ teaching visits](https://jdpelaez.github.io/#erasmus) in Sarajevo, Tirana and Budapest.
-- [Conference talks and panels](https://jdpelaez.github.io/#transfer) on cybersecurity practice.
+- [Conference talks and panels](https://jdpelaez.github.io/talks.html#selected) on cybersecurity practice.
+
+[Academic CV and teaching record](https://jdpelaez.github.io/academic-cv.html) · [Student supervision](https://jdpelaez.github.io/#supervision) · [Conference archive](https://jdpelaez.github.io/talks.html#archive) · [LinkedIn](https://www.linkedin.com/in/juan-pelaez-alvarez/)
