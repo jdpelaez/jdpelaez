@@ -12,7 +12,7 @@ My doctoral research asks how evidence from malware analysis can support inciden
 
 Multi-source malware intelligence search by family or exact file hash, supporting cybersecurity research, digital forensics and actionable cyber threat intelligence. Explore documented MITRE ATT&CK techniques, source coverage and scientific literature.
 
-[Launch application](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2) · [CITATION.cff](https://github.com/jdpelaez/jdpelaez.github.io/blob/main/malware2cti/CITATION.cff)
+[Launch application](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html) · [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2) · [CITATION.cff](https://github.com/jdpelaez/jdpelaez.github.io/blob/main/malware2cti/CITATION.cff)
 
 ## Academic and professional activities
 
