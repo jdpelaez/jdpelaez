@@ -6,6 +6,8 @@ My doctoral research asks how evidence from malware analysis can support inciden
 
 [Academic website](https://jdpelaez.github.io/) · [ORCID 0000-0002-6372-4159](https://orcid.org/0000-0002-6372-4159)
 
+[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://jdpelaez.github.io/malware2cti/es.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
+
 ## Research software
 
 ### [Malware2CTI](https://jdpelaez.github.io/malware2cti/)
