@@ -16,6 +16,8 @@ Multi-source malware intelligence search by family or exact file hash, supportin
 
 [Launch application](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html) · [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2) · [CITATION.cff](https://github.com/jdpelaez/jdpelaez.github.io/blob/main/malware2cti/CITATION.cff)
 
+[Teaching resources and evidence review worksheet](https://jdpelaez.github.io/malware2cti/research-resources.html) · [Selected publication references (BibTeX)](https://jdpelaez.github.io/publications.bib) · [Research updates](https://jdpelaez.github.io/research.atom)
+
 ## Academic and professional activities
 
 - [Selected technical articles](https://jdpelaez.github.io/#publications) on digital operational resilience and cybersecurity incidents.
