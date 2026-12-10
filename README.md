@@ -1,12 +1,21 @@
 # Juan Delfín Peláez Álvarez
 
-I teach cybersecurity and digital forensics at the University of León, Spain, and work on financial-sector cybersecurity at INCIBE.
+I teach cybersecurity and digital forensics at the University of León, Spain, and work on cybersecurity in the financial and ICT sectors at INCIBE.
 
 My doctoral research asks how evidence from malware analysis can support incident response. I am studying how analysts extract and validate indicators of compromise and turn those findings into actionable cyber threat intelligence.
 
 [Academic website](https://jdpelaez.github.io/) · [ORCID 0000-0002-6372-4159](https://orcid.org/0000-0002-6372-4159)
 
-- [Malware2CTI](https://jdpelaez.github.io/malware2cti/) — personal research software for multi-source malware and cyber threat intelligence discovery by family or hash. [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2).
+## Research software
+
+### [Malware2CTI](https://jdpelaez.github.io/malware2cti/)
+
+Multi-source malware intelligence search by family or exact file hash, supporting cybersecurity research, digital forensics and actionable cyber threat intelligence. Explore documented MITRE ATT&CK techniques, source coverage and scientific literature.
+
+[Launch application](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2) · [CITATION.cff](https://github.com/jdpelaez/jdpelaez.github.io/blob/main/malware2cti/CITATION.cff)
+
+## Academic and professional activities
+
 - [Selected technical articles](https://jdpelaez.github.io/#publications) on digital operational resilience and cybersecurity incidents.
 - [Erasmus+ teaching visits](https://jdpelaez.github.io/#erasmus) in Sarajevo, Tirana and Budapest.
 - [Conference talks and panels](https://jdpelaez.github.io/talks.html#selected) on cybersecurity practice.
