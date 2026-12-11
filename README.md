@@ -4,7 +4,7 @@ I teach cybersecurity and digital forensics at the University of León, Spain, a
 
 My doctoral research asks how evidence from malware analysis can support incident response. I am studying how analysts extract and validate indicators of compromise and turn those findings into actionable cyber threat intelligence.
 
-[Academic website](https://jdpelaez.github.io/) · [ORCID 0000-0002-6372-4159](https://orcid.org/0000-0002-6372-4159)
+[Academic website](https://jdpelaez.github.io/) · [ORCID 0000-0002-6372-4159](https://orcid.org/0000-0002-6372-4159) · [Google Scholar](https://scholar.google.com/citations?user=L5lZO-QAAAAJ) · [Official ULE faculty profile](https://www.unileon.es/ficheros/perfildocente/curriculum-jpela.pdf)
 
 [Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://jdpelaez.github.io/malware2cti/es.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
 
