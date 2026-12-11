@@ -20,7 +20,9 @@ Multi-source malware intelligence search by family or exact file hash, supportin
 
 ## Academic and professional activities
 
-- [Selected technical articles](https://jdpelaez.github.io/#publications) on digital operational resilience and cybersecurity incidents.
+- [Complete publication catalogue](https://jdpelaez.github.io/publications.html): Edufinet book chapter and working paper, INTECO cyber-resilience report, credited INCIBE e-commerce guide collaboration and signed technical articles.
+- [Cyber resilience report (2014)](https://jdpelaez.github.io/publications/ciber-resiliencia-2014.html) — original credits and external citations.
+- [Media coverage and knowledge transfer](https://jdpelaez.github.io/media.html) — selected independent reports and professional interviews.
 - [Erasmus+ teaching visits](https://jdpelaez.github.io/#erasmus) in Sarajevo, Tirana and Budapest.
 - [Conference talks and panels](https://jdpelaez.github.io/talks.html#selected) on cybersecurity practice.
 - Cisco NetAcad — CCNA Cybersecurity course director and instructor (2021, 2023 and 2024).
