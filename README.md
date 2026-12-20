@@ -1,22 +1,24 @@
 # Juan Delfín Peláez Álvarez
 
-I teach cybersecurity and digital forensics at the University of León, Spain, and work on cybersecurity in the financial and ICT sectors at INCIBE.
+I am a doctoral researcher and associate lecturer in cybersecurity and digital forensics at the University of León, Spain. My professional background includes cybersecurity and regulation in the financial and ICT sectors.
 
 My doctoral research asks how evidence from malware analysis can support incident response. I am studying how analysts extract and validate indicators of compromise and turn those findings into actionable cyber threat intelligence.
 
 [Academic website](https://jdpelaez.github.io/) · [ORCID 0000-0002-6372-4159](https://orcid.org/0000-0002-6372-4159) · [Google Scholar](https://scholar.google.com/citations?user=L5lZO-QAAAAJ) · [Official ULE faculty profile](https://www.unileon.es/ficheros/perfildocente/curriculum-jpela.pdf)
 
-[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://jdpelaez.github.io/malware2cti/es.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
+[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://malware2cti.com/es.html) · [Research guide](https://malware2cti.com/research-guide.html)
 
 ## Research software
 
-### [Malware2CTI](https://jdpelaez.github.io/malware2cti/)
+### [Malware2CTI](https://malware2cti.com/)
 
-Multi-source malware intelligence search by family or exact file hash, supporting cybersecurity research, digital forensics and actionable cyber threat intelligence. Explore documented MITRE ATT&CK techniques, source coverage and scientific literature.
+Software developed as part of my doctoral research, with applications in university teaching. Multi-source malware intelligence search by family or exact file hash, supporting cybersecurity research, digital forensics and actionable cyber threat intelligence. Explore documented MITRE ATT&CK techniques, source coverage and scientific literature.
 
-[Launch application](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html) · [Source code](https://github.com/jdpelaez/jdpelaez.github.io/tree/main/malware2cti/v2) · [CITATION.cff](https://github.com/jdpelaez/jdpelaez.github.io/blob/main/malware2cti/CITATION.cff)
+[Launch application](https://malware2cti.com/) · [Documentation and citation](https://malware2cti.com/about.html) · [Research guide](https://malware2cti.com/research-guide.html) · [Source code](https://github.com/jdpelaez/malware2cti/tree/main/v2) · [CITATION.cff](https://github.com/jdpelaez/malware2cti/blob/main/CITATION.cff)
 
-[Teaching resources and evidence review worksheet](https://jdpelaez.github.io/malware2cti/research-resources.html) · [Selected publication references (BibTeX)](https://jdpelaez.github.io/publications.bib) · [Research updates](https://jdpelaez.github.io/research.atom)
+[Teaching resources and evidence review worksheet](https://malware2cti.com/research-resources.html) · [Selected publication references (BibTeX)](https://jdpelaez.github.io/publications.bib) · [Research updates](https://jdpelaez.github.io/research.atom)
+
+I welcome research collaborations and scholarly contributions from researchers and institutions, particularly on evidence provenance, validation and reproducibility.
 
 ## Academic and professional activities
 
